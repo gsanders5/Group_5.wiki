@@ -1,1 +1,13 @@
-ToDO
+1. Authentication Story - I want to be able to log in and log out of my account. This feature should protect my information and enable me to access my account as smoothly and safely as possible.
+
+2. Friends story - I want to be able to send friend requests to other users, allowing them to accept or reject my request.
+
+3. Friend Interaction Story - I want to be able to access friend's profiles.
+
+4. Like and Comment Story - I want to be able to comment, like, and share posts on my feed or friends profiles.
+
+5. My Feed Story - I want to be able to access a feed that shows my friends most recent posts.
+
+6. Posting Story - I want to be able to edit and post text.
+
+
