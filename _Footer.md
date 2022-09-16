@@ -1,2 +1,0 @@
-## September 12th
-Connor, Graham, Krishna, Gavin, and Kai had a 10-minute meeting. We discussed how to divide the work for the software requirements specifications document. Since we have 5 members and there are 5 sections of the document we had a person work on each section. We also discussed that we will be using Django and SQLite for the project.
