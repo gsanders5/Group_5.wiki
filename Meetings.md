@@ -5,7 +5,12 @@
     - Decided Django, React, Postgresql
 * September 12, 2022
     - Divided up SRS document
-* September 16, 2022
+* September 16, 2022   
     - Finalized role assignments
     - Finish SRS
     - Developed Flow Diagrams
+* September 19, 2022
+    - discussed that features will be implemented for sprint 2
+    - log in, log out, and friends list are the goals for sprint 2
+    - 1 Django app will be used for all development
+
