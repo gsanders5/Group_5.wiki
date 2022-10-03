@@ -13,4 +13,9 @@
     - discussed that features will be implemented for sprint 2
     - log in, log out, and friends list are the goals for sprint 2
     - 1 Django app will be used for all development
+* October 3, 2022
+    - discussed the functionality of login and the privileges of each user
+    - discussed the interaction between the classes of the program
+    
+
 
