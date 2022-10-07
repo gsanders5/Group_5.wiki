@@ -6,7 +6,7 @@
 
 # In Progress:
 
-3. Friend Profile Interaction Story - I want to be able to access friend's profiles and view their public information and posts.[See Issue](https://github.com/gsanders5/Group_5/issues/55)
+3. Friend Profile Interaction Story - I want to be able to access friend's profiles and view their public information and posts. [See Issue](https://github.com/gsanders5/Group_5/issues/55)
 
 # In the queue:
 
