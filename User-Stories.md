@@ -1,6 +1,10 @@
+
+# Resolved:
 1. Authentication Story - I want to be able to log in and log out of my account. This feature should protect my information and enable me to access my account as smoothly and safely as possible. [See Issue](https://github.com/gsanders5/Group_5/issues/53)
 
-2. Friends story - I want to be able to send friend requests to other users, allowing them to accept or reject my request.
+2. Friends story - I want to be able to send friend requests to other users, allowing them to accept or reject my request. [See Issue](https://github.com/gsanders5/Group_5/issues/54)
+
+# In Progress:
 
 3. Friend Interaction Story - I want to be able to access friend's profiles.
 
@@ -9,5 +13,4 @@
 5. My Feed Story - I want to be able to access a feed that shows my friends most recent posts.
 
 6. Posting Story - I want to be able to edit and post text.
-
 
