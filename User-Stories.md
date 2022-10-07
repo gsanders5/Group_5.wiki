@@ -1,4 +1,4 @@
-1. Authentication Story - I want to be able to log in and log out of my account. This feature should protect my information and enable me to access my account as smoothly and safely as possible.
+1. Authentication Story - I want to be able to log in and log out of my account. This feature should protect my information and enable me to access my account as smoothly and safely as possible. [See Issue](https://github.com/gsanders5/Group_5/issues/53)
 
 2. Friends story - I want to be able to send friend requests to other users, allowing them to accept or reject my request.
 
