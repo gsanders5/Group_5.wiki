@@ -15,6 +15,10 @@
 > * Risk: 4
 > * Priority: 3
 
+3. My Profile Interaction Story - I want to be able post content to my profile where my friends can see. [See Issue](https://github.com/gsanders5/Group_5/issues/60)
+> * Risk: 4
+> * Priority: 3
+
 # In the queue:
 
 4. Like and Comment Story - I want to be able to comment, like, and share posts on my feed or friends profiles. [See Issue](https://github.com/gsanders5/Group_5/issues/56)
