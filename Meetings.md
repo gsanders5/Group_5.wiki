@@ -19,3 +19,5 @@
 * October 7, 2022
     - Discussed and finalized our sprint 2 submission.
     - Resolved various project issues and pull requests.
+    - Resolved bug with the search system
+    - Created and updated UML diagrams
