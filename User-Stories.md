@@ -9,14 +9,14 @@
 2. Friends story - I want to be able to send friend requests to other users, allowing them to accept or reject my request. [See Issue](https://github.com/gsanders5/Group_5/issues/54)
 > * Risk: 3
 > * Priority: 3
-![](https://cdn.discordapp.com/attachments/1013948507364798468/1028041183760486430/Screen_Shot_2022-10-07_at_3.28.23_PM.png)
+![](https://cdn.discordapp.com/attachments/1013948507364798468/1028041293076639754/Screen_Shot_2022-10-07_at_3.28.49_PM.png)
 
 # In Progress:
 
 3. Friend Profile Interaction Story - I want to be able to access friend's profiles and view their public information and posts. [See Issue](https://github.com/gsanders5/Group_5/issues/55)
 > * Risk: 4
 > * Priority: 3
-![](https://cdn.discordapp.com/attachments/1013948507364798468/1028041293076639754/Screen_Shot_2022-10-07_at_3.28.49_PM.png)
+
 3. My Profile Interaction Story - I want to be able post content to my profile where my friends can see. [See Issue](https://github.com/gsanders5/Group_5/issues/60)
 > * Risk: 4
 > * Priority: 3
