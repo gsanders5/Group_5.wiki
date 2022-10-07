@@ -10,9 +10,9 @@
 
 # In the queue:
 
-4. Like and Comment Story - I want to be able to comment, like, and share posts on my feed or friends profiles.
+4. Like and Comment Story - I want to be able to comment, like, and share posts on my feed or friends profiles. [See Issue](https://github.com/gsanders5/Group_5/issues/56)
 
-5. My Feed Story - I want to be able to access a feed that shows my friends most recent posts.
+5. My Feed Story - I want to be able to access a feed that shows my friends most recent posts. [See Issue](https://github.com/gsanders5/Group_5/issues/57)
 
-6. Posting Story - I want to be able to edit and post text.
+6. Posting Story - I want to be able to edit and post text. [See Issue](https://github.com/gsanders5/Group_5/issues/58)
 
