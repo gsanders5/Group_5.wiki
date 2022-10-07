@@ -6,7 +6,7 @@
 
 # In Progress:
 
-3. Friend Interaction Story - I want to be able to access friend's profiles.
+3. Friend Profile Interaction Story - I want to be able to access friend's profiles and view their public information.
 
 4. Like and Comment Story - I want to be able to comment, like, and share posts on my feed or friends profiles.
 
