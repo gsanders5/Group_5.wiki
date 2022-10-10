@@ -1,10 +1,10 @@
 * August 29, 2022
-    - Discussed basic roles and requirements for project
+    - Discussed basic roles and requirements for the project
 * September 5, 2022
-    - Discussed possible frameworks, database options, development options
-    - Decided Django, React, Postgresql
+    - Discussed possible frameworks, database options, and development options
+    - Decided on Django, React, Postgresql
 * September 12, 2022
-    - Divided up SRS document
+    - Divided up the SRS document
 * September 16, 2022   
     - Finalized role assignments
     - Finish SRS
@@ -21,3 +21,10 @@
     - Resolved various project issues and pull requests.
     - Resolved bug with the search system
     - Created and updated UML diagrams
+* October 10, 2022
+    - Discussed updating the content in the base HTML file
+    - Divided up the work for implementing test cases for features
+    - A post list will show the user, number of likes, description, optional image, comments, and a created at date
+    - A user not logged in will not have a feed and will instead be shown a read-only
+    - The home feed will be a merged list of posts from friends ordered by the created at date 
+   
