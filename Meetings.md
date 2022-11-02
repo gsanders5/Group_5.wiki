@@ -37,7 +37,7 @@
     - Worked on the Test_Plan document for sprint 4 
     - Planned for future updates 
     - Went over requirements for sprint 4
-* November 11, 2022
+* November 2, 2022
     - Implemented the comment feature 
     - Discussed how to create an edit post and delete post function 
     - Wrote test cases for the user stories 
