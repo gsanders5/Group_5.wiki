@@ -27,4 +27,19 @@
     - A post list will show the user, number of likes, description, optional image, comments, and a created at date
     - A user not logged in will not have a feed and will instead be shown a read-only
     - The home feed will be a merged list of posts from friends ordered by the created at date 
-   
+* October 21, 2022 
+    - Discussed how to implement the post function 
+    - Discussed the design of the timeline and posts 
+    - Discussed how to display posts with pictures 
+    - Discussed how to display posts with no texts 
+    - Decided where to place the like button, profile name, profile picture
+* October 28, 2022
+    - Worked on the Test_Plan document for sprint 4 
+    - Planned for future updates 
+    - Went over requirements for sprint 4
+* November 11, 2022
+    - Implemented the comment feature 
+    - Discussed how to create an edit post and delete post function 
+    - Wrote test cases for the user stories 
+    - Worked on where to display comments on the timeline posts 
+
