@@ -42,4 +42,6 @@
     - Discussed how to create an edit post and delete post function 
     - Wrote test cases for the user stories 
     - Worked on where to display comments on the timeline posts 
-
+* November 4, 2022
+    - Worked on test cases and the Test Plan document.
+    - Finalization of Sprint 3 features and implementation
