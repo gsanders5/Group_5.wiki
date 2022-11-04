@@ -10,3 +10,7 @@
 * Test the correct view is being used for the login page
 * Test for behavior on incorrect login
 
+# Post Test Cases:
+* Valid URL
+* Correct view used
+* Post creation successful
