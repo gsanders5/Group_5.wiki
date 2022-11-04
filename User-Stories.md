@@ -31,7 +31,7 @@ Acceptance Test: The user can use the search bar located on the top left of any 
 > > * 3: Frontend - Profile Interaction
 > > * 4: Models - Account
 
-Acceptance Test: When the user navigates to their personal homepage they are displayed a button to create a post. Once the user has clicked this button they can type message and add an optional image if they choose. Once they hit save the post will be shared to their friends timelines immediately. 
+Acceptance Test: When the user navigates to their personal homepage they are displayed a button to edit update their profile where they can add a message which is displayed on their profile page at all times.
 
 4. Friend Profile Interaction Story - I want to be able to access friend's profiles and view their public information and posts. [See Issue](https://github.com/gsanders5/Group_5/issues/55)
 > * Risk: 4
