@@ -10,8 +10,8 @@
 
 Acceptance Test: The user should be able to navigate to a registration page and create an account. After creating an account the user is automatically logged in, or alternatively they can access the login page to authenticate in the future.
 
-![](https://cdn.discordapp.com/attachments/1013948507364798468/1039287924295995432/Register_sequence_diagram.png)
-![](https://cdn.discordapp.com/attachments/1013948507364798468/1039287924295995432/Register_sequence_diagram.png)
+![](https://cdn.discordapp.com/attachments/1013948507364798468/1039293687181619220/Screen_Shot_2022-11-07_at_3.34.53_PM.png)
+![](https://cdn.discordapp.com/attachments/1013948507364798468/1039293687626203167/Screen_Shot_2022-11-07_at_3.35.53_PM.png)
 
 2. Friends story - I want to be able to send friend requests to other users, allowing them to accept or reject my request. [See Issue](https://github.com/gsanders5/Group_5/issues/54)
 > * Risk: 3
@@ -43,8 +43,7 @@ Acceptance Test: When the user navigates to their personal homepage they are dis
 
 Acceptance Test: The user can either search using the search bar in the top left or click on the post a friend has made to view their profile and publicly shared information.
 
-![](https://media.discordapp.net/attachments/1013948507364798468/1039287923213864980/Friend_request_sequence_diagram.png)
-![](https://cdn.discordapp.com/attachments/1013948507364798468/1039287923582976040/Friend_sequence_diagram.png)
+![](https://cdn.discordapp.com/attachments/1013948507364798468/1039293688012095508/Screen_Shot_2022-11-07_at_3.39.52_PM.png)
 
 5. Like and Comment Story - I want to be able to comment, like, and share posts on my feed. [See Issue](https://github.com/gsanders5/Group_5/issues/56)
 > * Risk: 2
